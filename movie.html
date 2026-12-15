@@ -34,32 +34,35 @@
       <p style="color:grey">
       find one that works
     </p>
+      <button onclick="cinesrc()">
+    cinesrc (no ads)
+  </button>
       <button onclick="cinezo()">
-    cinezo
+    cinezo (no ads)
   </button>
   <button onclick="embedsu()" id="embedsu">
-    embed.su
+    embed.su (no ads)
   </button>
     <button onclick="multi()" id="multi">
-      multi (ads)
+      multi
     </button>
     <button onclick="superr()" id="super">
-      super (ads)
+      super
     </button>
     <button onclick="vip()" id="vip">
-      vip (ads)
+      vip
     </button>
   <button onclick="vidsrc()" id="vidsrcp">
-      vid src (ads)
+      vid src
     </button>
   <button onclick="movieclub()">
-      Moviesapi (ads)
+      Moviesap
     </button>
   <button onclick="sstream()">
-    7tream (popup)
+    7tream
   </button>
   <button onclick="vidfast()">
-    vidfast (popup)
+    vidfast
   </button>
     </div>
     </inline>
@@ -121,6 +124,7 @@ async function info(){
     console.error(er.message)
   }
 }
+function cinesrc(){document.querySelector('#frame').src = `https://cinesrc.st/embed/movie/${url.searchParams.get("id")}`}
 function cinezo(){document.querySelector('#frame').src = `https://player.cinezo.live/embed/movie/${url.searchParams.get("id")}`}
 function multi(){document.querySelector('#frame').src = `https://multiembed.mov/?video_id=${url.searchParams.get("id")}&tmdb=1`};
 function superr(){document.querySelector('#frame').src = `https://www.2embed.to/embed/imdb/movie?id=${url.searchParams.get('id')}`};
