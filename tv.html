@@ -45,32 +45,35 @@
       <p style="color:grey">
       find one that works
     </p>
+  <button onclick="cinesrc()">
+    cinesrc (no ads)
+  </button>
   <button onclick="cinezo()">
-    cinezo
+    cinezo (no ads)
   </button>
   <button onclick="embedsu()" id="embedsu">
-    embed.su
+    embed.su (no ads)
   </button>
     <button onclick="multi()" id="multi">
-      multi (ads)
+      multi
     </button>
     <button onclick="superr()" id="super">
-      super (ads)
+      super
     </button>
     <button onclick="vip()" id="vip">
-      vip (ads)
+      vip
     </button>
   <button onclick="vidsrc()" id="vidsrcp">
-      vid src (ads)
+      vid src
     </button>
   <button onclick="movieclub()">
-      Moviesapi (ads)
+      Moviesapi
     </button>
     <button onclick="sstream()">
-    7tream (1 popup)
+    7tream
   </button>
     <button onclick="vidfast()">
-    vidfast (popup)
+    vidfast
   </button>
     </inline>
   <button onclick='ofs()' style="height:20px; width:70px; text-align:center">
@@ -296,6 +299,7 @@ if(url.searchParams.get("s") == 1 && url.searchParams.get("e") == 1){document.qu
 }
   episodes(url.searchParams.get("s"))
   document.querySelector('#select').addEventListener('change', () => {episodes(document.querySelector("#select").selectedIndex + 1)})
+function cinesrc(){document.querySelector('#frame').src = `https://cinesrc.st/embed/tv/${url.searchParams.get("id")}?s=${url.searchParams.get("s")}&e=${url.searchParams.get("e")}`}
 function cinezo(){document.querySelector('#frame').src = `https://player.cinezo.live/embed/tv/${url.searchParams.get("id")}/${url.searchParams.get("s")}/${url.searchParams.get("e")}`}
 function multi(){document.querySelector('#frame').src = `https://multiembed.mov/?video_id=${url.searchParams.get("id")}&tmdb=1&s=${url.searchParams.get("s")}&e=${url.searchParams.get("e")}`};
 function superr(){document.querySelector('#frame').src = `https://www.2embed.cc/embedtv/${url.searchParams.get("id")}&s=${url.searchParams.get("s")}&e=${url.searchParams.get("e")}`};
